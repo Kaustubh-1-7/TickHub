@@ -1,0 +1,23 @@
+# Rust/Cargo build artifacts
+/target/
+Cargo.lock
+
+# Node.js dependencies
+/node_modules/
+npm-debug.log
+yarn-error.log
+
+# Frontend build output
+/frontend/build/
+/frontend/.DS_Store
+
+# Shadow Agent logs and dependencies
+/shadow-agents/node_modules/
+
+# Environment variables
+.env
+
+# IDE and OS files
+.vscode/
+.idea/
+.DS_Store
